@@ -1,0 +1,13 @@
+bus,phases,baseline_kw,baseline_limit,cheapest_effective,hc_with_it_kw,fixed_pf_kw,volt_var_kw,export_limit_kw,storage_kw
+632,3,6000,thermal,export_limit,8570,5690,6000,8570,12000
+671,3,5130,overvoltage,export_limit,7330,5350,5630,7330,10270
+692,3,4410,thermal,export_limit,6310,4290,4410,6310,8830
+680,3,4180,overvoltage,fixed_pf,4900,4900,5090,5980,8370
+633,3,2570,thermal,export_limit,3670,2410,2570,3670,5140
+675,3,1870,thermal,export_limit,2670,1950,1880,2670,3740
+645,2,1150,thermal,export_limit,1640,1060,1140,1640,2300
+646,2,1100,overvoltage,export_limit,1580,1060,1140,1580,2310
+684,2,790,overvoltage,fixed_pf,970,970,810,1130,1590
+634,3,640,thermal,export_limit,920,580,640,920,1290
+611,1,610,thermal,export_limit,860,510,600,860,1200
+652,1,440,thermal,export_limit,630,400,430,630,890

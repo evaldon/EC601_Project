@@ -1,0 +1,2 @@
+id,type,finished,simulations,brute_sims,tool_calls,cost_usd,seconds,log,true_limit,agent_limit,true_element,agent_element,true_value,agent_value,value_ok,traced,limit_ok,element_ok,run
+hc_675,hosting_capacity,True,11,28,13,0.0627,12.0,v0_20261114_214330_hc_675_r1.json,thermal,thermal,line 692675,line 692675,1870.0,1870,True,True,True,True,1

@@ -1,0 +1,11 @@
+# Never commit secrets
+.env
+*.key
+
+# Generated or local-only files
+logs/
+IEEE13Nodeckt.dss
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+Claude outputs/

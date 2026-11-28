@@ -1,0 +1,11 @@
+id,type,finished,simulations,brute_sims,tool_calls,cost_usd,seconds,log,true_limit,agent_limit,true_element,agent_element,true_value,agent_value,value_ok,traced,limit_ok,element_ok,run
+hc_675,hosting_capacity,True,8,28,10,0.0402,9.7,v0_20261114_214914_hc_675_r1.json,thermal,thermal,line 692675,line 692675,1870.0,1870,True,True,True,True,1
+hc_680,hosting_capacity,True,13,52,15,0.0707,12.4,v0_20261114_214927_hc_680_r1.json,overvoltage,overvoltage,680.A,680.A,4180.0,4180,True,True,True,True,1
+hc_652,hosting_capacity,True,6,11,8,0.03,7.2,v0_20261114_214934_hc_652_r1.json,thermal,thermal,line 684652,line 684652,440.0,440,True,True,True,True,1
+hc_684,hosting_capacity,True,11,18,13,0.056,10.9,v0_20261114_214945_hc_684_r1.json,overvoltage,overvoltage,611.C,611.C,790.0,790,True,True,True,True,1
+hc_633,hosting_capacity,True,9,35,11,0.0433,9.5,v0_20261114_214954_hc_633_r1.json,thermal,thermal,line 632633,line 632633,2570.0,2570,True,True,True,True,1
+hc_646,hosting_capacity,True,7,14,9,0.0402,10.1,v0_20261114_215005_hc_646_r1.json,overvoltage,thermal,646.B,line 645646,1100.0,1150,True,True,False,True,1
+scr_675_1500,screening,True,1,1,2,0.013,4.7,v0_20261114_215009_scr_675_1500_r1.json,none,thermal,,line 692675,True,True,True,True,,,1
+scr_680_4500,screening,True,1,1,3,0.0138,3.7,v0_20261114_215013_scr_680_4500_r1.json,overvoltage,overvoltage,680.A,680.A,False,False,True,True,True,True,1
+scr_652_500,screening,True,1,1,3,0.0139,3.9,v0_20261114_215017_scr_652_500_r1.json,thermal,thermal,line 684652,line 684652,False,False,True,True,True,True,1
+scr_611_600,screening,True,1,1,2,0.013,3.6,v0_20261114_215020_scr_611_600_r1.json,none,overvoltage,,611.C,True,True,True,True,,,1

@@ -1,0 +1,4 @@
+date,version,model,notes,questions,runs,finished_pct,hc_accuracy_pct,screening_accuracy_pct,limit_accuracy_pct,element_accuracy_pct,traced_pct,avg_sims_hc,avg_brute_sims_hc,avg_cost_usd,total_cost_usd
+20261114_214330,v0,claude-sonnet-5-5,first try,1,1,100.0,100.0,,100.0,100.0,100.0,11.0,28.0,0.0627,0.063
+20261114_215020,v0,claude-sonnet-5-5,v0 baseline,10,10,100.0,100.0,100.0,87.5,100.0,100.0,9.0,26.3,0.0334,0.334
+20261118_135736,v0,claude-sonnet-5-5,v0 baseline,10,10,100.0,100.0,100.0,87.5,100.0,100.0,8.3,26.3,0.0325,0.325

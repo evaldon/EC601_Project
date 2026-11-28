@@ -1,0 +1,22 @@
+[
+  {"id": "hc_675", "type": "hosting_capacity", "feeder": "ieee13", "bus": "675",
+   "question": "What is the PV hosting capacity at bus 675 on the IEEE 13-node feeder?"},
+  {"id": "hc_680", "type": "hosting_capacity", "feeder": "ieee13", "bus": "680",
+   "question": "How much solar can be connected at bus 680 of the IEEE 13-node test feeder before something goes out of limits?"},
+  {"id": "hc_652", "type": "hosting_capacity", "feeder": "ieee13", "bus": "652",
+   "question": "Find the hosting capacity for PV at bus 652 (IEEE 13-node feeder)."},
+  {"id": "hc_684", "type": "hosting_capacity", "feeder": "ieee13", "bus": "684",
+   "question": "What's the largest solar installation bus 684 on the 13-node feeder can take, and what limits it?"},
+  {"id": "hc_633", "type": "hosting_capacity", "feeder": "ieee13", "bus": "633",
+   "question": "Determine the hosting capacity at bus 633 on the IEEE 13-node feeder."},
+  {"id": "hc_646", "type": "hosting_capacity", "feeder": "ieee13", "bus": "646",
+   "question": "On the IEEE 13-node feeder, how many kW of PV can bus 646 host?"},
+  {"id": "scr_675_1500", "type": "screening", "feeder": "ieee13", "bus": "675", "kw": 1500,
+   "question": "A developer wants to connect 1,500 kW of solar at bus 675 on the IEEE 13-node feeder. Does it pass the interconnection screen?"},
+  {"id": "scr_680_4500", "type": "screening", "feeder": "ieee13", "bus": "680", "kw": 4500,
+   "question": "Can bus 680 on the IEEE 13-node feeder accept a 4.5 MW PV system?"},
+  {"id": "scr_652_500", "type": "screening", "feeder": "ieee13", "bus": "652", "kw": 500,
+   "question": "Screen a 500 kW PV interconnection request at bus 652 of the IEEE 13-node feeder."},
+  {"id": "scr_611_600", "type": "screening", "feeder": "ieee13", "bus": "611", "kw": 600,
+   "question": "Is a 600 kW solar project at bus 611 on the IEEE 13-node feeder acceptable without upgrades?"}
+]
