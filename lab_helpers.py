@@ -11,6 +11,8 @@ The answers are never stored in the notebook: they are computed by the
 power flow every time, so the lab can't drift out of date.
 """
 
+import textwrap
+
 import matplotlib.pyplot as plt
 
 INK, INK_MUTED, GRID = "#0b0b0b", "#52514e", "#e4e3df"
@@ -25,6 +27,17 @@ plt.rcParams.update({
 _score = {"right": 0, "asked": 0}
 
 
+def _explain(why):
+    """Print an explanation: one string, or a list of paragraphs, wrapped for reading."""
+    if not why:
+        return
+    paragraphs = [why] if isinstance(why, str) else list(why)
+    print()
+    for para in paragraphs:
+        print(textwrap.fill(para, width=90))
+        print()
+
+
 def _missing(answer):
     return answer is None or (isinstance(answer, str) and answer.strip() in ("", "?"))
 
@@ -34,7 +47,7 @@ def check(answer, truth, why=""):
 
     answer  your prediction, e.g. "up", "thermal", "before 10:00"
     truth   the computed answer (same spelling as the choices offered)
-    why     one or two sentences explaining the physics
+    why     the explanation: a string, or a list of paragraphs
     """
     if _missing(answer):
         print("Write your prediction in the cell above first, then run it and this cell again.")
@@ -43,8 +56,7 @@ def check(answer, truth, why=""):
     ok = str(answer).strip().lower() == str(truth).strip().lower()
     _score["right"] += ok
     print(("RIGHT" if ok else "NOT QUITE") + f" - you said '{answer}', the power flow says '{truth}'.")
-    if why:
-        print(why)
+    _explain(why)
     return ok
 
 
@@ -62,8 +74,7 @@ def check_number(answer, truth, tolerance_pct=15, unit="", why=""):
     _score["right"] += ok
     print(("RIGHT" if ok else "NOT QUITE") + f" - you said {answer:,.0f}{unit}, the power flow says "
           f"{truth:,.0f}{unit} ({err:+.0f}%; within {tolerance_pct}% counts).")
-    if why:
-        print(why)
+    _explain(why)
     return ok
 
 
